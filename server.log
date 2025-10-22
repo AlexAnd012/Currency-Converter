@@ -1,0 +1,2 @@
+{"time":"2025-10-21T15:15:55.4750064+03:00","level":"INFO","msg":"listening on :8080"}
+{"time":"2025-10-21T15:16:18.9357603+03:00","level":"INFO","msg":"http_request","method":"GET","path":"/api/currencies","status":200,"bytes":1222,"request_id":"alex/H0F3CGG4hz-000001","duration":549851200,"remote_ip":"[::1]:64303","user_agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 YaBrowser/25.8.0.0 Safari/537.36"}
